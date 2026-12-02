@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Confession room ni kuya </title>
+</head>
+<body style="background-image: url('./watercolor-soft-earth-tones-background_52683-154023.avif'); background-size: cover;">
+    <div style="text-align: center;">
+    <h3> Hello! </h3>
+    <p> Welcome to my confession room! </p>
+    <p> I have a simple question for you!</p>
+    <p> DO YOU LIKE ME? </p>
+    <img src="./me-confused.gif" alt="Confused" width="300"
+        style="display: block; margin-left: auto; margin-right: auto; border-radius: 20px;"
+        height="300">
+
+    <img src='./Butterfly.png' width="150" height="150" style="display: block; margin-left: 900px; margin-top: -400px;">
+       
+    </div>
+
+
+    <div style="text-align: center; margin-top: 260px;">
+            <button id="NBTN" onclick="SayNo()" style="font-size:26px; background-color: #dce4dc; color: red; border-radius: 20px; padding: 10px 20px; text-align: center; text-decoration: none; display: inline-block; margin-left: 140px; margin-right: auto; cursor: pointer;"> NO </button>
+        
+    </div>
+
+    <div style="text-align: center; margin-top: -55px;">
+        <button id="YBTN" onclick="SayYes()" style="font-size:25px; background-color: #dce4dc; color: rgb(24, 218, 40); border-radius: 20px; padding: 10px 20px; text-align: center; text-decoration: none; display: inline-block; margin-left: -150px; margin-right: auto; cursor: pointer;"> YES </button>
+    </div>
+
+    <script>
+
+        let SayYessize = 26;
+        let SayNosize = 26;
+        
+        function SayYes() {
+           window.location.href = "yes.html";
+
+        }
+        
+        function SayNo() {
+            SayNosize -=5;
+            SayYessize +=30;
+            document.getElementById("NBTN").style.fontSize = SayNosize +"px";
+            document.getElementById("YBTN").style.fontSize = SayYessize + "px";
+            if (SayNosize <= 6) {
+                document.getElementById("NBTN").style.fontSize = "0px";
+                document.getElementById("NBTN").style.display = "none";
+                
+            }
+        }
+
+    </script>
+
+
+</body>
+</html>
